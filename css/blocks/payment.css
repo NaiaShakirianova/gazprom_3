@@ -1,0 +1,51 @@
+.payment__head {
+    font-family: "Noto Sans", "Arial", sans-serif;
+    font-weight: 700;
+    font-size: 32px;
+    line-height: 36px;
+    letter-spacing: 0%;
+    color: #1E222E;
+    text-align: center;
+    margin: 0 0 40px 0;
+}
+
+.payment__list {
+    display: flex;
+    flex-direction: row;
+    margin: 0 0 100px 0;
+    padding: 0;
+    list-style-type: none;
+    gap: 40px;
+    justify-self: center;
+}
+
+.payment__item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.payment__img {
+    margin: 0 0 20px 0;
+}
+
+.payment__heading {
+    font-family: "Noto Sans", "Arial", sans-serif;
+    font-weight: 700;
+    font-size: 24px;
+    line-height: 28px;
+    letter-spacing: 0%;
+    text-align: center;
+    color: #1E222E;
+    margin: 0 0 12px 0;
+}
+
+.payment__text {
+    font-family: "Noto Sans", "Arial", sans-serif;
+    font-weight: 400;
+    font-size: 15px;
+    line-height: 20px;
+    letter-spacing: 0%;
+    text-align: center;
+    color: #696E82;
+}

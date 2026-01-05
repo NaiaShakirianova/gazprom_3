@@ -1,0 +1,36 @@
+.header {
+  padding: 16px 0;
+}
+
+.header__wrapper {
+  display: flex;
+}
+
+.header__logo-link {
+  display: flex;
+  margin: 0 auto 0 0;
+}
+
+.header__btn {
+  align-self: center;
+}
+
+.header__buttons {
+  align-self: center;
+  border: 1px solid #DBDFEC;
+  padding: 6px;
+  border-radius: 12px;
+  margin-right: 24px;
+  display: flex;
+}
+
+.header__lang {
+  display: flex;
+  gap: 12px;
+  background-color: transparent;
+  align-self: center;
+  align-items: center;
+  border: 1px solid #DBDFEC;
+  padding: 18px 22px;
+  border-radius: 12px;
+}

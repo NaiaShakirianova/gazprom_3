@@ -1,0 +1,52 @@
+.website__head {
+    font-family: "Noto Sans", "Arial", sans-serif;
+    font-weight: 700;
+    font-size: 32px;
+    line-height: 36px;
+    letter-spacing: 0%;
+    text-align: center;
+    color: #1E222E;
+    margin: 0 0 40px 0;
+}
+
+.website__item {
+    display: flex;
+    flex-direction: column;
+    text-align: left;
+}
+
+.website__list {
+    display: flex;
+    flex-direction: row;
+    margin: 0 0 100px 0;
+    padding: 0;
+    list-style-type: none;
+    gap: 32px;
+}
+
+.website__img-wrapper {
+    width: 286px;
+    height: 326px;
+    background-color: #F6F6F6;
+    border-radius: 16px;
+    margin: 0 0 20px 0;
+}
+
+.website__heading {
+    font-family: "Noto Sans", "Arial", sans-serif;
+    font-weight: 700;
+    font-size: 24px;
+    line-height: 28px;
+    letter-spacing: 0%;
+    color: #1E222E;
+    margin: 0 0 12px 0;
+}
+
+.website__text {
+    font-family: "Noto Sans", "Arial", sans-serif;
+    font-weight: 400;
+    font-size: 15px;
+    line-height: 20px;
+    letter-spacing: 0%;
+    color: #696E82;
+}
